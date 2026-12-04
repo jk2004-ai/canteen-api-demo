@@ -9,6 +9,8 @@ import java.util.Map;
 import java.util.Optional;
 import java.util.concurrent.atomic.AtomicLong;
 
+// Team 01 feature simulation: prepare the starter menu for the canteen.
+
 @Service
 public class MenuService {
 
